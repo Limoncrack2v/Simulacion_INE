@@ -1,0 +1,5 @@
+mesa>=3.5
+solara
+pandas
+matplotlib
+pytest
